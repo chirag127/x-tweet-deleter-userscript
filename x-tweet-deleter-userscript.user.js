@@ -9,9 +9,9 @@
 // @match        https://twitter.com/*
 // @icon         https://x.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/x-tweet-deleter-userscript
-// @supportURL   https://github.com/chirag127/x-tweet-deleter-userscript/issues
-// @downloadURL  https://github.com/chirag127/x-tweet-deleter-userscript/raw/main/x-tweet-deleter-userscript.user.js
-// @updateURL    https://github.com/chirag127/x-tweet-deleter-userscript/raw/main/x-tweet-deleter-userscript.user.js
+// @supportURL  https://github.com/chirag127/x-tweet-deleter-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/x-tweet-deleter-userscript/main/x-tweet-deleter.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/x-tweet-deleter-userscript/main/x-tweet-deleter.user.js
 // @grant        none
 // @noframes
 // @run-at       document-idle
