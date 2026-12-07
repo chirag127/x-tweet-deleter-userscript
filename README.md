@@ -36,6 +36,20 @@ Deletion cannot be undone. Run a narrow date range first, confirm the preview, a
 
 The script acts with your own signed-in session against your own account. It is not an anti-bot bypass - it uses the same endpoints the site's own page uses.
 
+## Configuration
+
+Panel fields persist in `localStorage` under `xtd.settings.v1`: From, To, Keyword, Include reposts, Max deletes (1-3200, default 200) and Workers (1-5, default 3).
+
+## Test
+
+No test suite. Syntax check: `node --check x-tweet-deleter.user.js`. Live behavior needs a signed-in x.com session; try a narrow date range and a small cap first.
+
+## Project layout
+
+- `x-tweet-deleter.user.js` - the product (installed via `@downloadURL`).
+- `x-tweet-deleter-userscript.user.js` - byte-identical copy of the same script.
+- `AGENTS.md` - agent rules. `okf/` - knowledge bundle.
+
 ## Documentation
 
 See the [migration documentation](../../docs/migration.md) for source provenance, installation migration, and verification commands.
