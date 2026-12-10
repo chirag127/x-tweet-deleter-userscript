@@ -15,15 +15,7 @@ There is no build, package.json or test suite.
 node --check x-tweet-deleter.user.js && echo OK
 ```
 
-Healthy output (verified 2026-12-07): `OK`.
-
-## Confirm the two script copies match
-
-```bash
-cmp x-tweet-deleter.user.js x-tweet-deleter-userscript.user.js && echo SAME
-```
-
-Healthy output (verified 2026-12-07): `SAME`.
+Healthy output (verified 2026-12-10): `OK`.
 
 ## Live check
 

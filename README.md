@@ -47,12 +47,11 @@ No test suite. Syntax check: `node --check x-tweet-deleter.user.js`. Live behavi
 ## Project layout
 
 - `x-tweet-deleter.user.js` - the product (installed via `@downloadURL`).
-- `x-tweet-deleter-userscript.user.js` - byte-identical copy of the same script.
 - `AGENTS.md` - agent rules. `okf/` - knowledge bundle.
 
 ## Documentation
 
-See the [migration documentation](../../docs/migration.md) for source provenance, installation migration, and verification commands.
+See the [migration documentation](https://github.com/chirag127/userscripts/blob/main/docs/migration.md) for source provenance, installation migration, and verification commands.
 
 ## License
 

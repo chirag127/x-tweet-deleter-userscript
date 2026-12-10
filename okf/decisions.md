@@ -12,4 +12,4 @@ generated: {by: claude-code, at: 2026-12-07}
 - Dry run first, one confirm: scan never deletes; Delete N is the only trigger.
 - Bounded load: 3 workers by default, jitter, one retry on 429/5xx, then log and skip.
 - Settings persist in localStorage so they survive reloads.
-- Why a duplicate `x-tweet-deleter-userscript.user.js` exists is not documented [GUESS: kept for an older install URL].
+- Keep only `x-tweet-deleter.user.js` at the repo root (referenced by `@downloadURL`, `@updateURL`, and the userscripts catalog); the redundant `x-tweet-deleter-userscript.user.js` copy was removed.
